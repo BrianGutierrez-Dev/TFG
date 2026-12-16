@@ -4,6 +4,8 @@ Aplicación web de gestión y reputación de clientes para talleres mecánicos.
 
 > "Protege tu taller, conoce a tus clientes"
 
+Trabajo de Fin de Grado de DAM, presentado y evaluado con un **10**. Actualmente es el programa que se usa en el taller de mi padre.
+
 ## Descripción
 
 BlackList permite a los talleres mecánicos registrar clientes, consultar
