@@ -31,8 +31,8 @@ vehículos de cortesía con control de contratos de alquiler y devoluciones.
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/briangutierrez/blacklist-app.git
-cd blacklist-app
+git clone https://github.com/BrianGutierrez-Dev/TFG.git
+cd TFG
 npm install
 ```
 
